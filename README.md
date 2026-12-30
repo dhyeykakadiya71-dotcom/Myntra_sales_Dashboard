@@ -143,7 +143,7 @@ The data model includes these tables:
 
 ### 2. Product Analysis
 
-![Product Analysis page showing product distribution, inventory, brand revenue, product table and order status](Project_overview/Product_analysis_page.png)
+![Product Analysis page showing product distribution, inventory, brand revenue, product table and order status](Project_Overview/Product_analysis_page.png)
 
 *Product distribution, inventory, revenue comparison and order status.*
 
